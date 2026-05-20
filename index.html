@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduQuiz — Подготовка к тестам</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="quiz-container">
+        
+        <div id="start-screen" class="screen">
+            <div class="brand">
+                <div class="logo-icon">✨</div>
+                <h1>EduQuiz</h1>
+            </div>
+            <p class="subtitle">Выбери вариант или запусти общий тест по всем вопросам для максимальной прокачки:</p>
+            
+            <div id="mode-selection">
+                <button class="mode-btn" data-variant="1">
+                    <span class="mode-title">Вариант 1</span>
+                    <span class="mode-desc">Мультимедиа и графические библиотеки</span>
+                </button>
+                <button class="mode-btn" data-variant="2">
+                    <span class="mode-title">Вариант 2</span>
+                    <span class="mode-desc">Тест временно недоступен</span>
+                </button>
+                <button class="mode-btn" data-variant="3">
+                    <span class="mode-title">Вариант 3</span>
+                    <span class="mode-desc">Тест временно недоступен</span>
+                </button>
+                <button class="mode-btn" data-variant="4">
+                    <span class="mode-title">Вариант 4</span>
+                    <span class="mode-desc">Тест временно недоступен</span>
+                </button>
+                <button class="mode-btn all-modes" data-variant="all">
+                    <span class="mode-title">🔮 Все вопросы объединенные</span>
+                    <span class="mode-desc">Микс из всех доступных вариантов</span>
+                </button>
+            </div>
+        </div>
+
+        <div id="question-screen" class="screen hidden">
+            <div class="quiz-header">
+                <div class="header-meta">
+                    <span id="current-mode-tag" class="tag">Вариант 1</span>
+                    <span id="progress-text">Вопрос 1 из 25</span>
+                </div>
+                <div class="progress-bar-container">
+                    <div id="progress-bar"></div>
+                </div>
+            </div>
+            
+            <h2 id="question-text">Текст вопроса отобразится здесь?</h2>
+            
+            <div id="options-container">
+                </div>
+
+            <div class="quiz-footer">
+                <button id="next-btn" class="action-btn hidden">Следующий вопрос →</button>
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen hidden">
+            <div class="result-header">
+                <h2>Тестирование завершено</h2>
+                <div id="score-wrapper">
+                    <span id="score-text">0</span>
+                    <span class="score-total">/ 25</span>
+                </div>
+                <p id="result-comment">Отличный результат! Давай разберем сложные моменты.</p>
+            </div>
+            
+            <div class="review-section">
+                <h3>Твои ответы и разбор ошибок</h3>
+                <div id="review-container">
+                    </div>
+            </div>
+            
+            <div class="result-actions">
+                <button id="restart-btn" class="action-btn">🔄 Пройти еще раз</button>
+                <button id="home-btn" class="action-btn secondary-btn">🏠 На главную</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
